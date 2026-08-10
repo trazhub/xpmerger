@@ -1,0 +1,17 @@
+name: XPMerger
+version: '${project.version}'
+main: com.trazz.xpmerger.XPMerger
+api-version: '1.20'
+author: trazz
+description: Merges nearby XP orbs into bigger clumps to reduce entity lag.
+
+commands:
+  xpmerger:
+    description: Manage the XPMerger plugin.
+    usage: /xpmerger reload
+    permission: xpmerger.admin
+
+permissions:
+  xpmerger.admin:
+    description: Allows use of /xpmerger admin commands.
+    default: op

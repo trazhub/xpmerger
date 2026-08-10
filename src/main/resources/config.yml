@@ -1,0 +1,20 @@
+# XPMerger configuration
+
+# Radius (in blocks) within which XP orbs are considered "nearby" and eligible to merge.
+merge-radius: 2.5
+
+# How often (in ticks, 20 ticks = 1 second) the periodic sweep scans for orbs to merge.
+sweep-interval-ticks: 20
+
+# Merge orbs instantly as they spawn (catches burst drops like wither kills before they tick).
+instant-merge: true
+
+# Periodically sweep all loaded orbs and merge any that are close together.
+periodic-sweep: true
+
+# Maximum XP value an orb can have before it stops absorbing other orbs.
+# Set to -1 for uncapped (no limit).
+max-orb-value: -1
+
+# Log each merge to console. Useful for tuning merge-radius, noisy otherwise.
+debug: false

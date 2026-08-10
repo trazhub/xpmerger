@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="75%">
+      <stop offset="0%" stop-color="#132018"/>
+      <stop offset="55%" stop-color="#0a120d"/>
+      <stop offset="100%" stop-color="#050805"/>
+    </radialGradient>
+
+    <radialGradient id="orbCore" cx="38%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#f4ffd6"/>
+      <stop offset="35%" stop-color="#a6e86a"/>
+      <stop offset="70%" stop-color="#5aa838"/>
+      <stop offset="100%" stop-color="#215c22"/>
+    </radialGradient>
+
+    <radialGradient id="orbSmall" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#f4ffd6"/>
+      <stop offset="40%" stop-color="#9be05f"/>
+      <stop offset="100%" stop-color="#2c6e2a"/>
+    </radialGradient>
+
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8be24d" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#8be24d" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="trailA" x1="58" y1="70" x2="118" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8be24d" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#a6f26a" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="trailB" x1="198" y1="66" x2="138" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8be24d" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#a6f26a" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="trailC" x1="166" y1="200" x2="132" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8be24d" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#a6f26a" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="256" height="256" fill="url(#bg)"/>
+
+  <path d="M58 70 Q 90 95 118 118" fill="none" stroke="url(#trailA)" stroke-width="9" stroke-linecap="round"/>
+  <path d="M198 66 Q 165 95 138 118" fill="none" stroke="url(#trailB)" stroke-width="9" stroke-linecap="round"/>
+  <path d="M166 200 Q 148 165 132 138" fill="none" stroke="url(#trailC)" stroke-width="9" stroke-linecap="round"/>
+
+  <circle cx="58" cy="70" r="13" fill="url(#orbSmall)" stroke="#173817" stroke-width="2"/>
+  <circle cx="198" cy="66" r="11" fill="url(#orbSmall)" stroke="#173817" stroke-width="2"/>
+  <circle cx="166" cy="200" r="12" fill="url(#orbSmall)" stroke="#173817" stroke-width="2"/>
+
+  <circle cx="128" cy="128" r="70" fill="url(#glow)"/>
+
+  <circle cx="128" cy="128" r="48" fill="url(#orbCore)" stroke="#173817" stroke-width="3"/>
+  <ellipse cx="112" cy="110" rx="14" ry="9" fill="#ffffff" opacity="0.55"/>
+</svg>
